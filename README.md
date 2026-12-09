@@ -13,16 +13,16 @@ The site focuses on what automation systems do, how they solve business problems
 
 ## Site sections
 
-- Hero and brand positioning
-- AI automation system categories
-- Process overview
-- Visual system showcase
-- Skill showcase
-- Tool stack
-- Industry examples
-- Before / after business impact
-- System examples
-- Contact links
+- Hero with one primary action (WhatsApp)
+- Before and after
+- Benefits
+- Tagline
+- Use cases by business type
+- How it works
+- FAQ
+- Final call to action
+
+Design rules follow `landing-page-design` from elayadesign/ai-design-skills.
 
 ## Public contact links
 
@@ -32,9 +32,9 @@ The site focuses on what automation systems do, how they solve business problems
 
 ## Files
 
-- `index.html`: website markup
-- `styles.css`: website design, animations, and theme system
-- `assets/`: brand image assets
+- `index.html`, `styles.css`, `script.js`: the page
+- `privacy.html`, `terms.html`, `404.html`: supporting pages
+- `assets/`: logo, favicon, share image, Geist font
 - `case-studies.md`: internal portfolio notes
 
 No raw n8n exports or secret configuration files are included.

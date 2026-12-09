@@ -1,672 +1,130 @@
 <!doctype html>
 <html lang="en" data-theme="dark">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Uniqx by Abdalrhman Diaa | AI Automation Systems</title>
-    <meta name="description" content="Uniqx by Abdalrhman Diaa designs AI automation systems with n8n, OpenAI, WhatsApp, Telegram, CRMs, APIs, and workflow architecture.">
-    <link rel="stylesheet" href="./styles.css?v=20260612-capabilities">
-  </head>
-  <body>
-    <div class="automation-current" aria-hidden="true">
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uniqx | AI automation for customer follow up, Cairo</title>
+<meta name="description" content="Uniqx by Abdalrhman Diaa builds n8n and AI workflows that reply to customers, save leads, collect bookings, and notify your team.">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css">
+<script>try{var t=localStorage.getItem('uniqx-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add('js')</script>
+<link rel="canonical" href="https://abdalrhmandiaaeldeen-bit.github.io/uniqx-ai-automation/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abdalrhmandiaaeldeen-bit.github.io/uniqx-ai-automation/">
+<meta property="og:title" content="Uniqx | AI automation for customer follow up">
+<meta property="og:description" content="n8n and AI workflows that reply, save leads, collect bookings, and notify your team.">
+<meta property="og:image" content="https://abdalrhmandiaaeldeen-bit.github.io/uniqx-ai-automation/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does Uniqx build?", "acceptedAnswer": {"@type": "Answer", "text": "AI automation systems for customer support, lead capture, booking, follow up, and team notifications."}}, {"@type": "Question", "name": "What do you need from me to start?", "acceptedAnswer": {"@type": "Answer", "text": "The process you want to improve, the tools you use today, and the result you want."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Price comes after the system is defined. I help you outline the workflow before we talk about price."}}, {"@type": "Question", "name": "Which tools can you connect?", "acceptedAnswer": {"@type": "Answer", "text": "n8n, OpenAI, WhatsApp, Telegram, Google Sheets, CRMs, webhooks, and APIs."}}, {"@type": "Question", "name": "Can it reply in Arabic?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. An Arabic support assistant can detect intent, reply in a controlled style, and hand off when needed."}}, {"@type": "Question", "name": "What happens when a request needs a person?", "acceptedAnswer": {"@type": "Answer", "text": "Requests that need judgment, pricing, or approval are routed to the right person on your team."}}, {"@type": "Question", "name": "What if a message is unclear or a step fails?", "acceptedAnswer": {"@type": "Answer", "text": "Missing details, failed API calls, and unclear messages follow fallback paths that you can see."}}, {"@type": "Question", "name": "Will my business details appear publicly?", "acceptedAnswer": {"@type": "Answer", "text": "No. Client names, credentials, private exports, and sensitive workflow details are not published."}}]}</script>
+</head>
+<body>
+<a class="skip button-sm" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="bar" aria-label="Main navigation">
+    <a class="brand" href="#top" aria-label="Diaa uniqx home"><svg class="logo" viewBox="0 0 1262 300" role="img" aria-label="Diaa uniqx"><rect width="300" height="300" rx="72" fill="#8c3a4b"/><path fill="#f3eeef" d="M85 230V70H149.1Q167.3 70 182.6 75.8Q197.9 81.6 209.3 92.3Q220.8 103.1 227 117.7Q233.2 132.3 233.2 150Q233.2 167.5 227 182.2Q220.8 196.9 209.4 207.6Q198.1 218.2 182.8 224.1Q167.5 230 149.6 230ZM120.6 101V198.7H148.7Q163.2 198.7 174.1 192.9Q184.9 187.2 190.8 176.1Q196.7 165 196.7 149.8Q196.7 134.6 190.7 123.7Q184.7 112.8 174 106.9Q163.2 101 148.7 101Z" transform="translate(85 0) scale(.95 1) translate(-85 0)"/><rect x="210" y="195" width="35" height="35" rx="7" fill="#a8a1a4"/><path fill="var(--text)" d="M375 220V86.1H428.7Q443.8 86.1 456.6 91Q469.4 95.8 479 104.8Q488.6 113.8 493.8 126Q499 138.3 499 153.1Q499 167.7 493.8 180Q488.6 192.3 479.1 201.2Q469.6 210.1 456.8 215.1Q444 220 429 220ZM404.8 112.1V193.8H428.3Q440.4 193.8 449.5 189Q458.6 184.2 463.6 174.9Q468.5 165.6 468.5 152.9Q468.5 140.2 463.5 131.1Q458.4 122 449.4 117Q440.4 112.1 428.3 112.1ZM515.3 220V127.8H544.3V220ZM529.9 115.1Q523.1 115.1 518.6 110.5Q514.2 105.8 514.2 99.2Q514.2 92.4 518.6 87.8Q523.1 83.3 529.9 83.3Q536.8 83.3 541.1 87.8Q545.5 92.4 545.5 99.2Q545.5 105.8 541.1 110.5Q536.8 115.1 529.9 115.1ZM603.3 221.9Q590.6 221.9 580.7 215.6Q570.7 209.4 564.9 198.6Q559.1 187.8 559.1 173.9Q559.1 160.1 564.9 149.3Q570.7 138.5 580.7 132.2Q590.6 125.9 603.3 125.9Q612.6 125.9 620.2 129.5Q624.9 131.8 628.7 135.4V127.8H657.2V220H628.7V212.6Q625.1 216 620.2 218.3Q612.6 221.9 603.3 221.9ZM609.2 195.7Q618.5 195.7 624.2 189.6Q629.9 183.4 629.9 173.9Q629.9 167.5 627.3 162.5Q624.7 157.6 620.1 154.9Q615.5 152.1 609.4 152.1Q603.3 152.1 598.7 154.9Q594 157.6 591.3 162.5Q588.5 167.5 588.5 173.9Q588.5 180.2 591.2 185.1Q593.8 190 598.6 192.9Q603.3 195.7 609.2 195.7ZM716.1 221.9Q703.4 221.9 693.5 215.6Q683.5 209.4 677.7 198.6Q672 187.8 672 173.9Q672 160.1 677.7 149.3Q683.5 138.5 693.5 132.2Q703.4 125.9 716.1 125.9Q725.4 125.9 733 129.5Q737.8 131.8 741.6 135.4V127.8H770V220H741.6V212.6Q738 216 733 218.3Q725.4 221.9 716.1 221.9ZM722 195.7Q731.3 195.7 737 189.6Q742.7 183.4 742.7 173.9Q742.7 167.5 740.1 162.5Q737.6 157.6 732.9 154.9Q728.3 152.1 722.2 152.1Q716.1 152.1 711.5 154.9Q706.9 157.6 704.1 162.5Q701.4 167.5 701.4 173.9Q701.4 180.2 704 185.1Q706.7 190 711.4 192.9Q716.1 195.7 722 195.7Z"/><path fill="var(--muted)" d="M863.3 221.9Q852.3 221.9 843.5 216.9Q834.8 211.9 829.9 203.1Q825 194.3 825 182.6V130.7H841.9V181.8Q841.9 189.2 844.5 194.5Q847 199.9 851.9 202.7Q856.8 205.5 863.3 205.5Q873.3 205.5 878.9 199.2Q884.6 192.9 884.6 181.8V130.7H901.5V182.6Q901.5 194.3 896.6 203.1Q891.7 211.9 883.2 216.9Q874.6 221.9 863.3 221.9ZM987.4 220V167.9Q987.4 157.8 981 151.2Q974.6 144.6 964.4 144.6Q957.7 144.6 952.4 147.6Q947.2 150.7 944.2 155.9Q941.1 161.2 941.1 167.9V220H924.2V130.7H941.1V142.2Q945.3 136.9 951.3 133.4Q959.4 128.9 969.5 128.9Q979.7 128.9 987.5 133.9Q995.3 139 999.8 147.2Q1004.3 155.4 1004.3 164.6V220ZM1027.4 220V130.7H1044.3V220ZM1035.9 112.9Q1031.2 112.9 1028.2 109.8Q1025.1 106.7 1025.1 102Q1025.1 97.5 1028.2 94.4Q1031.2 91.3 1035.9 91.3Q1040.6 91.3 1043.6 94.4Q1046.6 97.5 1046.6 102Q1046.6 106.7 1043.6 109.8Q1040.6 112.9 1035.9 112.9ZM1107.5 221.9Q1095.1 221.9 1085.1 215.8Q1075.1 209.7 1069.4 199.1Q1063.7 188.6 1063.7 175.5Q1063.7 162.3 1069.4 151.8Q1075.1 141.3 1085.1 135.1Q1095.1 128.9 1107.3 128.9Q1117.6 128.9 1125.7 133Q1132.6 136.7 1137.2 142.9V130.7H1154.1V257.4H1137.2V207.8Q1132.6 214 1125.7 217.6Q1117.6 221.9 1107.5 221.9ZM1110.1 205.9Q1122.7 205.9 1130.4 197.4Q1138.1 188.8 1138.1 175.5Q1138.1 166.3 1134.6 159.4Q1131.1 152.5 1124.8 148.7Q1118.6 144.8 1110.1 144.8Q1101.6 144.8 1095.2 148.8Q1088.7 152.7 1084.9 159.6Q1081.2 166.4 1081.2 175.3Q1081.2 184.3 1084.9 191.2Q1088.7 198 1095.2 202Q1101.6 205.9 1110.1 205.9Z"/><path fill="var(--accent-text)" d="M1227.4 220 1211.9 195 1195.8 220H1167L1197 177.2L1168.6 136.1H1199.5L1213.4 158.9L1227.6 136.1H1256.3L1228.3 176.7L1258 220Z"/></svg></a>
+    <div class="links"><a class="title-4" href="#systems">Systems</a><a class="title-4" href="#use-cases">Use cases</a><a class="title-4" href="#process">Process</a><a class="title-4" href="#faq">FAQ</a></div>
+    <button class="icon-button theme-toggle" type="button" aria-label="Switch color theme"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,16.37a86.4,86.4,0,0,1,16,3V212.67a86.4,86.4,0,0,1-16,3Zm32,9.26a87.81,87.81,0,0,1,16,10.54V195.83a87.81,87.81,0,0,1-16,10.54ZM40,128a88.11,88.11,0,0,1,80-87.63V215.63A88.11,88.11,0,0,1,40,128Zm160,50.54V77.46a87.82,87.82,0,0,1,0,101.08Z"/></svg></button>
+    <a class="button primary button-sm header-cta" href="https://wa.me/message/2RP4AK5WXXLLE1" target="_blank" rel="noreferrer">WhatsApp</a>
+    <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+  </nav>
+  <div class="menu" id="menu" aria-label="Mobile menu">
+    <a class="heading-4" href="#systems">Systems</a><a class="heading-4" href="#use-cases">Use cases</a><a class="heading-4" href="#process">Process</a><a class="heading-4" href="#faq">FAQ</a>
+    <a class="button primary button-md" href="https://wa.me/message/2RP4AK5WXXLLE1" target="_blank" rel="noreferrer"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></svg><span>Map my workflow on WhatsApp</span></a>
+  </div>
+</header>
 
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Uniqx home">
-        <span class="brand-mark" aria-hidden="true">
-          <img src="./assets/uniqx-logo-enhanced.png?v=20260611-uniqx-official" alt="">
-        </span>
-        <span>
-          <strong>Uniqx</strong>
-          <small>by Abdalrhman Diaa</small>
-        </span>
-      </a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#systems">Systems</a>
-        <a href="#use-cases">Use cases</a>
-        <a href="#process">Process</a>
-        <a href="#visuals">Visuals</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#trust">Control</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode">
-        <span class="theme-icon" aria-hidden="true">
-          <span class="sun-icon"></span>
-          <span class="moon-icon"></span>
-        </span>
-        <span class="toggle-text">Dark</span>
-      </button>
-    </header>
+<main id="main">
+<span id="top"></span>
+<section class="hero wrap">
+  <div class="hero-copy">
+    <p class="status caption-1"><span aria-hidden="true"></span>Available for new automation projects</p>
+    <h1 class="heading-1">Stop following up <br>with customers by&nbsp;hand</h1>
+    <p class="lead muted">For clinics, online stores, real estate teams, and restaurants. I build n8n and AI workflows that reply, save lead details, and notify your team.</p>
+    <a class="button primary button-md" href="https://wa.me/message/2RP4AK5WXXLLE1" target="_blank" rel="noreferrer"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></svg><span>Map my workflow on WhatsApp</span></a>
+    <p class="caption-2 muted">We define the system before talking about price.</p>
+    <p class="proof body-5"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg>25+ workflow concepts reviewed and refined</p>
+  </div>
+  <figure class="flow-card">
+    <figcaption class="title-4">Example workflow</figcaption>
+    <ol>
+      <li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M256,136a8,8,0,0,1-8,8H232v16a8,8,0,0,1-16,0V144H200a8,8,0,0,1,0-16h16V112a8,8,0,0,1,16,0v16h16A8,8,0,0,1,256,136Zm-57.87,58.85a8,8,0,0,1-12.26,10.3C165.75,181.19,138.09,168,108,168s-57.75,13.19-77.87,37.15a8,8,0,0,1-12.25-10.3c14.94-17.78,33.52-30.41,54.17-37.17a68,68,0,1,1,71.9,0C164.6,164.44,183.18,177.07,198.13,194.85ZM108,152a52,52,0,1,0-52-52A52.06,52.06,0,0,0,108,152Z"/></svg><div><span class="title-3">Lead captured</span><span class="caption-2 muted">Saved to your CRM</span></div></li>
+      <li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M227.32,28.68a16,16,0,0,0-15.66-4.08l-.15,0L19.57,82.84a16,16,0,0,0-2.49,29.8L102,154l41.3,84.87A15.86,15.86,0,0,0,157.74,248q.69,0,1.38-.06a15.88,15.88,0,0,0,14-11.51l58.2-191.94c0-.05,0-.1,0-.15A16,16,0,0,0,227.32,28.68ZM157.83,231.85l-.05.14,0-.07-40.06-82.3,48-48a8,8,0,0,0-11.31-11.31l-48,48L24.08,98.25l-.07,0,.14,0L216,40Z"/></svg><div><span class="title-3">AI reply sent</span><span class="caption-2 muted">Answered on WhatsApp</span></div></li>
+      <li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,71.1a8,8,0,0,1-10.78-3.42,94.13,94.13,0,0,0-33.46-36.91,8,8,0,1,1,8.54-13.54,111.46,111.46,0,0,1,39.12,43.09A8,8,0,0,1,224,71.1ZM35.71,72a8,8,0,0,0,7.1-4.32A94.13,94.13,0,0,1,76.27,30.77a8,8,0,1,0-8.54-13.54A111.46,111.46,0,0,0,28.61,60.32,8,8,0,0,0,35.71,72Zm186.1,103.94A16,16,0,0,1,208,200H167.2a40,40,0,0,1-78.4,0H48a16,16,0,0,1-13.79-24.06C43.22,160.39,48,138.28,48,112a80,80,0,0,1,160,0C208,138.27,212.78,160.38,221.81,175.94ZM150.62,200H105.38a24,24,0,0,0,45.24,0ZM208,184c-10.64-18.27-16-42.49-16-72a64,64,0,0,0-128,0c0,29.52-5.38,53.74-16,72Z"/></svg><div><span class="title-3">Team notified</span><span class="caption-2 muted">Update sent to Telegram</span></div></li>
+    </ol>
+  </figure>
+</section>
 
-    <main id="top">
-      <section class="hero" aria-label="Uniqx AI automation hero">
-        <div class="flow-lines" aria-hidden="true">
-          <span></span>
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
+<section class="section wrap reveal" aria-labelledby="change-title">
+  <h2 class="heading-2" id="change-title">What changes in your day</h2>
+  <div class="compare">
+    <div class="card"><h3 class="heading-6">Before</h3><ul class="body-3 muted"><li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Messages are handled manually</li><li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Leads get lost between chats and sheets</li><li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>The team repeats the same answers</li><li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>Nobody knows who should follow up</li></ul></div>
+    <div class="card strong"><h3 class="heading-6">After</h3><ul class="body-3"><li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>Customers get structured replies faster</li><li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>Qualified leads are saved automatically</li><li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>The team sees clean context</li><li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>Follow up is part of the system</li></ul></div>
+  </div>
+</section>
 
-        <div class="hero-copy">
-          <p class="availability"><span></span> Available for new automation projects</p>
-          <h1>AI automation systems for real business work.</h1>
-          <p class="hero-text">I design workflows that handle repetitive operations across support, leads, booking, follow-up, and team notifications using n8n, AI agents, WhatsApp, CRMs, APIs, and the tools your team already uses.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="https://wa.me/message/2RP4AK5WXXLLE1" target="_blank" rel="noreferrer">Start on WhatsApp</a>
-            <a class="button secondary" href="#systems">See systems</a>
-          </div>
-          <div class="trust-row" aria-label="Professional focus">
-            <span>Automation Consultant</span>
-            <span>n8n Workflow Builder</span>
-            <span>AI Customer Support</span>
-            <span>Lead Generation</span>
-          </div>
-        </div>
+<section class="section wrap reveal" id="systems">
+  <div class="section-head"><h2 class="heading-2">What you get</h2><p class="body-3 muted">Each system receives information, understands it, decides the next step, and saves what matters.</p></div>
+  <div class="benefits"><article class="card"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.07,186.76a80,80,0,0,0-62.5-114.17A80,80,0,1,0,23.93,138.76l-7.27,24.71a16,16,0,0,0,19.87,19.87l24.71-7.27a80.39,80.39,0,0,0,25.18,7.35,80,80,0,0,0,108.34,40.65l24.71,7.27a16,16,0,0,0,19.87-19.86ZM62,159.5a8.28,8.28,0,0,0-2.26.32L32,168l8.17-27.76a8,8,0,0,0-.63-6,64,64,0,1,1,26.26,26.26A8,8,0,0,0,62,159.5Zm153.79,28.73L224,216l-27.76-8.17a8,8,0,0,0-6,.63,64.05,64.05,0,0,1-85.87-24.88A79.93,79.93,0,0,0,174.7,89.71a64,64,0,0,1,41.75,92.48A8,8,0,0,0,215.82,188.23Z"/></svg><h3 class="heading-5">Customers get answers at any hour</h3><p class="body-3 muted">AI support agents answer common questions, collect missing details, and hand off when a person is needed.</p><ul class="tags caption-4"><li>WhatsApp</li><li>Telegram</li><li>Human handoff</li></ul></article><article class="card"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M230.6,49.53A15.81,15.81,0,0,0,216,40H40A16,16,0,0,0,28.19,66.76l.08.09L96,139.17V216a16,16,0,0,0,24.87,13.32l32-21.34A16,16,0,0,0,160,194.66V139.17l67.74-72.32.08-.09A15.8,15.8,0,0,0,230.6,49.53ZM40,56h0Zm106.18,74.58A8,8,0,0,0,144,136v58.66L112,216V136a8,8,0,0,0-2.16-5.47L40,56H216Z"/></svg><h3 class="heading-5">Fewer leads go cold</h3><p class="body-3 muted">Inquiries are captured, qualified, and saved, and the right person is notified.</p><ul class="tags caption-4"><li>Qualification</li><li>CRM updates</li><li>Follow up</li></ul></article><article class="card"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M237.66,18.34a8,8,0,0,0-11.32,0l-52.4,52.41-5.37-5.38a32.05,32.05,0,0,0-45.26,0L100,88.69l-6.34-6.35A8,8,0,0,0,82.34,93.66L88.69,100,65.37,123.31a32,32,0,0,0,0,45.26l5.38,5.37-52.41,52.4a8,8,0,0,0,11.32,11.32l52.4-52.41,5.37,5.38a32,32,0,0,0,45.26,0L156,167.31l6.34,6.35a8,8,0,0,0,11.32-11.32L167.31,156l23.32-23.31a32,32,0,0,0,0-45.26l-5.38-5.37,52.41-52.4A8,8,0,0,0,237.66,18.34Zm-116.29,161a16,16,0,0,1-22.62,0L76.69,157.25a16,16,0,0,1,0-22.62L100,111.31,144.69,156Zm57.94-57.94L156,144.69,111.31,100l23.32-23.31a16,16,0,0,1,22.62,0l22.06,22A16,16,0,0,1,179.31,121.37ZM88.57,35A8,8,0,0,1,103.43,29l8,20A8,8,0,0,1,96.57,55ZM24.57,93A8,8,0,0,1,35,88.57l20,8A8,8,0,0,1,49,111.43l-20-8A8,8,0,0,1,24.57,93ZM231.43,163a8,8,0,0,1-10.4,4.46l-20-8A8,8,0,1,1,207,144.57l20,8A8,8,0,0,1,231.43,163Zm-64,58.06A8,8,0,0,1,152.57,227l-8-20A8,8,0,0,1,159.43,201Z"/></svg><h3 class="heading-5">Your tools share the same information</h3><p class="body-3 muted">n8n workflows connect apps, sheets, CRMs, notifications, and AI decisions into one process.</p><ul class="tags caption-4"><li>n8n</li><li>Webhooks</li><li>APIs</li></ul></article><article class="card"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M245.66,74.34l-32-32a8,8,0,0,0-11.32,11.32L220.69,72H208c-49.33,0-61.05,28.12-71.38,52.92-9.38,22.51-16.92,40.59-49.48,42.84a40,40,0,1,0,.1,16c43.26-2.65,54.34-29.15,64.14-52.69C161.41,107,169.33,88,208,88h12.69l-18.35,18.34a8,8,0,0,0,11.32,11.32l32-32A8,8,0,0,0,245.66,74.34ZM48,200a24,24,0,1,1,24-24A24,24,0,0,1,48,200Z"/></svg><h3 class="heading-5">Repeat tasks become one clear process</h3><p class="body-3 muted">A task that is repetitive or stuck between tools can usually be turned into a workflow with the right logic.</p><ul class="tags caption-4"><li>Process mapping</li><li>Architecture</li><li>Roadmaps</li></ul></article></div>
+</section>
 
-        <div class="hero-visual" aria-label="Interactive automation visual">
-          <div class="brand-screen">
-            <img src="./assets/uniqx-logo-enhanced.png?v=20260611-uniqx-official" alt="Uniqx AI Automation Solutions logo">
-          </div>
+<section class="tagline wrap" aria-label="Our goal">
+  <p class="heading-2" data-words>The goal is not to add more tools. <br>The goal is to remove friction.</p>
+</section>
 
-          <div class="workflow-card" id="workflowCard">
-            <div class="workflow-card-inner">
-              <div class="workflow-topline">
-                <span class="live-dot"></span>
-                <strong>Live Workflow</strong>
-                <small>Running</small>
-              </div>
-              <div class="workflow-step">
-                <span class="step-dot green"></span>
-                <div>
-                  <strong>Lead captured</strong>
-                  <small>Saved to CRM</small>
-                </div>
-                <b>92%</b>
-              </div>
-              <div class="meter"><span style="width:92%"></span></div>
-              <div class="workflow-step">
-                <span class="step-dot cyan"></span>
-                <div>
-                  <strong>AI reply sent</strong>
-                  <small>WhatsApp response</small>
-                </div>
-                <b>78%</b>
-              </div>
-              <div class="meter"><span style="width:78%"></span></div>
-              <div class="workflow-step">
-                <span class="step-dot amber"></span>
-                <div>
-                  <strong>Team notified</strong>
-                  <small>Telegram update</small>
-                </div>
-                <b>65%</b>
-              </div>
-              <div class="meter"><span style="width:65%"></span></div>
-              <div class="workflow-tags">
-                <span>n8n</span>
-                <span>OpenAI</span>
-                <span>Webhooks</span>
-                <span>CRM</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+<section class="section wrap reveal" id="use-cases">
+  <div class="section-head"><h2 class="heading-2">See it in your business</h2><p class="body-3 muted">Wording, data, and handoff rules change by industry. The structure stays the same.</p></div>
+  <div class="tabs" role="tablist" aria-label="Business type"><button class="tab button-sm" role="tab" type="button" id="tab-clinics" aria-controls="panel-clinics" aria-selected="true" tabindex="0">Clinics</button><button class="tab button-sm" role="tab" type="button" id="tab-ecommerce" aria-controls="panel-ecommerce" aria-selected="false" tabindex="-1">Ecommerce</button><button class="tab button-sm" role="tab" type="button" id="tab-realestate" aria-controls="panel-realestate" aria-selected="false" tabindex="-1">Real estate</button><button class="tab button-sm" role="tab" type="button" id="tab-restaurants" aria-controls="panel-restaurants" aria-selected="false" tabindex="-1">Restaurants</button><button class="tab button-sm" role="tab" type="button" id="tab-custom" aria-controls="panel-custom" aria-selected="false" tabindex="-1">Custom operations</button></div>
+  <div class="panels card"><div class="panel" role="tabpanel" id="panel-clinics" aria-labelledby="tab-clinics">
+<div><h3 class="heading-5">Booking and patient inquiries</h3><p class="body-3 muted">Patients ask about doctors, services, prices, or appointment slots. The system collects the missing details and prepares a clean booking request.</p></div>
+<dl><div><dt class="caption-3">Problem</dt><dd class="body-2">Reception gets repeated messages and incomplete booking details.</dd></div><div><dt class="caption-3">System</dt><dd class="body-2">AI asks for name, phone, service, and preferred time, then saves the request.</dd></div><div><dt class="caption-3">Result</dt><dd class="body-2">The team receives a complete patient request instead of a messy chat.</dd></div></dl>
+</div><div class="panel" role="tabpanel" id="panel-ecommerce" aria-labelledby="tab-ecommerce">
+<div><h3 class="heading-5">Product questions and order intent</h3><p class="body-3 muted">Customers ask about products, prices, availability, delivery, and ordering steps. The system answers clearly and keeps order intent structured.</p></div>
+<dl><div><dt class="caption-3">Problem</dt><dd class="body-2">Support repeats the same answers and misses buyers who are ready.</dd></div><div><dt class="caption-3">System</dt><dd class="body-2">AI answers common questions, collects order details, and saves the customer context.</dd></div><div><dt class="caption-3">Result</dt><dd class="body-2">The team sees organized requests and follows up with the right customer faster.</dd></div></dl>
+</div><div class="panel" role="tabpanel" id="panel-realestate" aria-labelledby="tab-realestate">
+<div><h3 class="heading-5">Lead qualification before the first call</h3><p class="body-3 muted">Buyers and renters send budget, area, timing, and property preferences. The automation turns raw chat into a useful lead profile.</p></div>
+<dl><div><dt class="caption-3">Problem</dt><dd class="body-2">Sales teams get raw messages without enough context to prioritize.</dd></div><div><dt class="caption-3">System</dt><dd class="body-2">The workflow collects budget, location, timeline, and property type, then routes the lead.</dd></div><div><dt class="caption-3">Result</dt><dd class="body-2">The salesperson has clear context before calling.</dd></div></dl>
+</div><div class="panel" role="tabpanel" id="panel-restaurants" aria-labelledby="tab-restaurants">
+<div><h3 class="heading-5">Reservations and menu questions</h3><p class="body-3 muted">Customers ask about reservations, menus, opening hours, delivery, and special requests. The system handles the repeated parts and escalates the rest.</p></div>
+<dl><div><dt class="caption-3">Problem</dt><dd class="body-2">Staff lose time answering repeated questions during busy hours.</dd></div><div><dt class="caption-3">System</dt><dd class="body-2">AI replies to common questions, collects reservation details, and alerts the team.</dd></div><div><dt class="caption-3">Result</dt><dd class="body-2">Customers get faster answers while the team handles the important exceptions.</dd></div></dl>
+</div><div class="panel" role="tabpanel" id="panel-custom" aria-labelledby="tab-custom">
+<div><h3 class="heading-5">Any repeated business process</h3><p class="body-3 muted">Work with repeated inputs, rules, tools, and follow up can usually become a controlled automation system.</p></div>
+<dl><div><dt class="caption-3">Problem</dt><dd class="body-2">Manual work is spread between chats, sheets, calls, and memory.</dd></div><div><dt class="caption-3">System</dt><dd class="body-2">We map the process, define rules, connect tools, and add human approval where needed.</dd></div><div><dt class="caption-3">Result</dt><dd class="body-2">The business gets one clear system instead of scattered manual work.</dd></div></dl>
+</div></div>
+  <h3 class="heading-6 also-title">Also handled</h3>
+  <ul class="also"><li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,48H40A16,16,0,0,0,24,64V224a15.85,15.85,0,0,0,9.24,14.5A16.13,16.13,0,0,0,40,240a15.89,15.89,0,0,0,10.25-3.78l.09-.07L83,208H216a16,16,0,0,0,16-16V64A16,16,0,0,0,216,48ZM40,224h0ZM216,192H80a8,8,0,0,0-5.23,1.95L40,224V64H216ZM88,112a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H96A8,8,0,0,1,88,112Zm0,32a8,8,0,0,1,8-8h64a8,8,0,1,1,0,16H96A8,8,0,0,1,88,144Z"/></svg><div><span class="title-3">Comment replies</span><p class="body-6 muted">Replies to Facebook and Instagram comments with approved wording and flags serious leads.</p></div></li><li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,71.1a8,8,0,0,1-10.78-3.42,94.13,94.13,0,0,0-33.46-36.91,8,8,0,1,1,8.54-13.54,111.46,111.46,0,0,1,39.12,43.09A8,8,0,0,1,224,71.1ZM35.71,72a8,8,0,0,0,7.1-4.32A94.13,94.13,0,0,1,76.27,30.77a8,8,0,1,0-8.54-13.54A111.46,111.46,0,0,0,28.61,60.32,8,8,0,0,0,35.71,72Zm186.1,103.94A16,16,0,0,1,208,200H167.2a40,40,0,0,1-78.4,0H48a16,16,0,0,1-13.79-24.06C43.22,160.39,48,138.28,48,112a80,80,0,0,1,160,0C208,138.27,212.78,160.38,221.81,175.94ZM150.62,200H105.38a24,24,0,0,0,45.24,0ZM208,184c-10.64-18.27-16-42.49-16-72a64,64,0,0,0-128,0c0,29.52-5.38,53.74-16,72Z"/></svg><div><span class="title-3">Appointment reminders</span><p class="body-6 muted">Sends reminders, records confirmations or cancellations, and updates the team.</p></div></li><li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.23.11-.38,0l-54.72-33.65a8,8,0,0,0-8.38,0L69.09,215.94c-.15.09-.19.12-.38,0a.37.37,0,0,1-.17-.48l14.88-62.8a8,8,0,0,0-2.56-7.91l-48.7-42c-.12-.1-.23-.19-.13-.5s.18-.27.33-.29l63.92-5.16A8,8,0,0,0,103,91.86l24.62-59.61c.08-.17.11-.25.35-.25s.27.08.35.25L153,91.86a8,8,0,0,0,6.75,4.92l63.92,5.16c.15,0,.24,0,.33.29S224,102.63,223.84,102.73Z"/></svg><div><span class="title-3">Review collection</span><p class="body-6 muted">Asks customers for feedback after service, shares your review link, and alerts the team about problems.</p></div></li><li><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M146.34,98.34,164.69,80,146.34,61.66a8,8,0,0,1,11.32-11.32L176,68.69l18.34-18.35a8,8,0,0,1,11.32,11.32L187.32,80l18.34,18.34a8,8,0,0,1-11.32,11.32L176,91.31l-18.34,18.35a8,8,0,0,1-11.32-11.32Zm77.54,84.74A56.26,56.26,0,0,1,168,232C88.6,232,24,167.4,24,88A56.26,56.26,0,0,1,72.92,32.12a16,16,0,0,1,16.62,9.52l21.12,47.15,0,.12A16,16,0,0,1,109.39,104c-.18.27-.37.52-.57.77L88,129.45c7.49,15.22,23.41,31,38.83,38.51l24.34-20.71a8.12,8.12,0,0,1,.75-.56,16,16,0,0,1,15.17-1.4l.13.06,47.11,21.11A16,16,0,0,1,223.88,183.08Zm-15.88-2s-.07,0-.11,0h0l-47-21.05-24.35,20.71a8.44,8.44,0,0,1-.74.56,16,16,0,0,1-15.75,1.14c-18.73-9.05-37.4-27.58-46.46-46.11a16,16,0,0,1,1-15.7,6.13,6.13,0,0,1,.57-.77L96,95.15l-21-47a.61.61,0,0,1,0-.12A40.2,40.2,0,0,0,40,88,128.14,128.14,0,0,0,168,216,40.21,40.21,0,0,0,208,181.07Z"/></svg><div><span class="title-3">Missed call follow up</span><p class="body-6 muted">Messages the caller, asks how you can help, and saves the inquiry as a lead.</p></div></li></ul>
+</section>
 
-      <section class="metrics" aria-label="Portfolio summary">
-        <div class="reveal">
-          <strong data-count="25">0</strong>
-          <span>workflow concepts reviewed and refined</span>
-        </div>
-        <div class="reveal">
-          <strong data-count="5">0</strong>
-          <span>system categories ready to present</span>
-        </div>
-        <div class="reveal">
-          <strong>n8n</strong>
-          <span>workflow core engine</span>
-        </div>
-        <div class="reveal">
-          <strong>AI</strong>
-          <span>OpenAI-powered agents</span>
-        </div>
-      </section>
+<section class="section wrap reveal" id="process">
+  <div class="section-head"><h2 class="heading-2">How it works</h2></div>
+  <ol class="steps">
+    <li><span class="caption-3">Step 1</span><h3 class="heading-5">Audit the process</h3><p class="body-3 muted">We map the repeated tasks, messages, tools, handoffs, and decisions that slow you down.</p></li>
+    <li><span class="caption-3">Step 2</span><h3 class="heading-5">Design the workflow</h3><p class="body-3 muted">I define the inputs, conditions, AI prompts, routing, storage, and human fallback rules.</p></li>
+    <li><span class="caption-3">Step 3</span><h3 class="heading-5">Build and connect</h3><p class="body-3 muted">The system is connected through n8n, APIs, WhatsApp, sheets, CRMs, and notifications.</p></li>
+  </ol>
+</section>
 
-      <section id="systems" class="section">
-        <div class="section-heading">
-          <p class="eyebrow">What Uniqx builds</p>
-          <h2>Automation systems built around real business problems.</h2>
-          <p>Each system is designed to receive information, understand it, decide the next step, save what matters, and keep the customer or team updated.</p>
-        </div>
+<section class="section wrap reveal faq" id="faq">
+  <h2 class="heading-2">Questions before you message</h2>
+  <dl><div><dt class="title-2">What does Uniqx build?</dt><dd class="body-3 muted">AI automation systems for customer support, lead capture, booking, follow up, and team notifications.</dd></div><div><dt class="title-2">What do you need from me to start?</dt><dd class="body-3 muted">The process you want to improve, the tools you use today, and the result you want.</dd></div><div><dt class="title-2">How much does it cost?</dt><dd class="body-3 muted">Price comes after the system is defined. I help you outline the workflow before we talk about price.</dd></div><div><dt class="title-2">Which tools can you connect?</dt><dd class="body-3 muted">n8n, OpenAI, WhatsApp, Telegram, Google Sheets, CRMs, webhooks, and APIs.</dd></div><div><dt class="title-2">Can it reply in Arabic?</dt><dd class="body-3 muted">Yes. An Arabic support assistant can detect intent, reply in a controlled style, and hand off when needed.</dd></div><div><dt class="title-2">What happens when a request needs a person?</dt><dd class="body-3 muted">Requests that need judgment, pricing, or approval are routed to the right person on your team.</dd></div><div><dt class="title-2">What if a message is unclear or a step fails?</dt><dd class="body-3 muted">Missing details, failed API calls, and unclear messages follow fallback paths that you can see.</dd></div><div><dt class="title-2">Will my business details appear publicly?</dt><dd class="body-3 muted">No. Client names, credentials, private exports, and sensitive workflow details are not published.</dd></div></dl>
+</section>
 
-        <div class="system-grid">
-          <article class="system-card reveal">
-            <span class="card-icon">AI</span>
-            <span class="card-label">Sales and support</span>
-            <h3>AI Customer Support Agents</h3>
-            <p>24/7 assistants that answer common questions, collect missing details, recommend the right next step, and hand off when a human is needed.</p>
-            <div class="card-tags">
-              <span>WhatsApp</span>
-              <span>Telegram</span>
-              <span>Human handoff</span>
-            </div>
-          </article>
+<section class="section wrap reveal final" id="contact">
+  <h2 class="heading-2">Have a repetitive process? <br>Let us turn it into a&nbsp;system.</h2>
+  <p class="body-3 muted">Share the workflow, the tools you use, and the result you want.</p>
+  <a class="button primary button-md" href="https://wa.me/message/2RP4AK5WXXLLE1" target="_blank" rel="noreferrer"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></svg><span>Map my workflow on WhatsApp</span></a>
+  <p class="caption-2 muted">We define the system before talking about price.</p>
+  <p class="socials body-5"><a href="https://www.linkedin.com/in/abdalrhmandiaa/" target="_blank" rel="noreferrer"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></svg>LinkedIn</a><a href="https://www.facebook.com/abdelrhmandiaaAI" target="_blank" rel="noreferrer"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"/></svg>Facebook</a></p>
+</section>
+</main>
 
-          <article class="system-card reveal">
-            <span class="card-icon">n8n</span>
-            <span class="card-label">Operations</span>
-            <h3>n8n Workflow Automation</h3>
-            <p>Reliable workflows that connect apps, APIs, sheets, CRMs, notifications, and AI decisions into one automated process.</p>
-            <div class="card-tags">
-              <span>Webhooks</span>
-              <span>APIs</span>
-              <span>Error-aware logic</span>
-            </div>
-          </article>
-
-          <article class="system-card reveal">
-            <span class="card-icon">CRM</span>
-            <span class="card-label">Growth</span>
-            <h3>Lead Generation Systems</h3>
-            <p>Automated funnels that capture inquiries, qualify prospects, save lead data, and notify the right person before the opportunity gets cold.</p>
-            <div class="card-tags">
-              <span>Qualification</span>
-              <span>CRM updates</span>
-              <span>Follow-up</span>
-            </div>
-          </article>
-
-          <article class="system-card reveal">
-            <span class="card-icon">OPS</span>
-            <span class="card-label">Custom</span>
-            <h3>Business Process Optimization</h3>
-            <p>If a task is repetitive, unclear, or stuck between tools, it can usually be turned into a workflow with the right logic and automation design.</p>
-            <div class="card-tags">
-              <span>Process mapping</span>
-              <span>Workflow architecture</span>
-              <span>Roadmaps</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="use-cases" class="section usecase-section">
-        <div class="section-heading">
-          <p class="eyebrow">Use cases</p>
-          <h2>Pick the business type and see what the system can handle.</h2>
-          <p>Different industries need different wording, data, and handoff rules. The structure stays the same: capture the request, understand it, save what matters, and notify the right person.</p>
-        </div>
-
-        <div class="usecase-tabs" role="tablist" aria-label="Business use cases">
-          <button class="is-active" type="button" data-usecase="clinics">Clinics</button>
-          <button type="button" data-usecase="ecommerce">Ecommerce</button>
-          <button type="button" data-usecase="realestate">Real estate</button>
-          <button type="button" data-usecase="restaurants">Restaurants</button>
-          <button type="button" data-usecase="custom">Custom ops</button>
-        </div>
-
-        <div class="usecase-panel reveal" data-usecase-panel>
-          <div>
-            <p class="eyebrow" data-usecase-label>Clinics</p>
-            <h3 data-usecase-title>Booking and patient inquiry flow</h3>
-            <p data-usecase-description>Patients ask about doctors, services, prices, or appointment slots. The system collects the missing details and prepares a clean booking request.</p>
-          </div>
-          <div class="usecase-flow">
-            <article><small>Problem</small><strong data-usecase-problem>Reception gets repeated messages and incomplete booking details.</strong></article>
-            <article><small>System</small><strong data-usecase-system>AI asks for name, phone, service, preferred time, and saves the request.</strong></article>
-            <article><small>Result</small><strong data-usecase-result>The team receives a complete patient request instead of a messy chat.</strong></article>
-          </div>
-        </div>
-      </section>
-
-      <section id="process" class="section process-section">
-        <div class="section-heading compact">
-          <p class="eyebrow">How it works</p>
-          <h2>From messy process to connected automation.</h2>
-          <p>The work starts with understanding the real business flow, then turning it into a system that can receive data, make decisions, and keep the team updated.</p>
-        </div>
-
-        <div class="process-grid">
-          <article class="process-card reveal">
-            <span>01</span>
-            <h3>Audit the process</h3>
-            <p>We map the repeated tasks, messages, tools, handoffs, and decisions that currently slow the business down.</p>
-          </article>
-          <article class="process-card reveal">
-            <span>02</span>
-            <h3>Design the workflow</h3>
-            <p>I define the inputs, conditions, AI prompts, routing logic, storage points, and human fallback rules before building.</p>
-          </article>
-          <article class="process-card reveal">
-            <span>03</span>
-            <h3>Build and connect</h3>
-            <p>The system gets connected through n8n, APIs, WhatsApp, sheets, CRMs, and notifications so the operation runs clearly.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="trust" class="section trust-section">
-        <div class="section-heading compact">
-          <p class="eyebrow">Trust and control</p>
-          <h2>Built with control, not random AI.</h2>
-          <p>Automation should make work clearer, not risky. Every workflow needs visible inputs, rules, fallbacks, and a way for humans to step in when needed.</p>
-        </div>
-
-        <div class="control-grid">
-          <article class="control-card reveal"><span>01</span><h3>Human handoff</h3><p>When the request needs judgment, pricing, or approval, the system routes it to the right person.</p></article>
-          <article class="control-card reveal"><span>02</span><h3>Clear inputs and outputs</h3><p>Each workflow defines what data enters, what decision is made, and where the final result goes.</p></article>
-          <article class="control-card reveal"><span>03</span><h3>Error-aware logic</h3><p>Missing details, failed API calls, and unclear messages get handled with fallback paths.</p></article>
-          <article class="control-card reveal"><span>04</span><h3>Private workflow handling</h3><p>Client names, credentials, private exports, and sensitive workflow details are not shown publicly.</p></article>
-        </div>
-      </section>
-
-      <section id="visuals" class="section visual-section">
-        <div class="section-heading compact">
-          <p class="eyebrow">How work moves</p>
-          <h2>From customer message to saved lead, reply, and team update.</h2>
-          <p>This visual shows how one incoming request can be captured, understood, saved, routed, and followed up without the team handling every step manually.</p>
-        </div>
-
-        <div class="visual-grid">
-          <article class="automation-map reveal">
-            <div class="map-node input">Customer message</div>
-            <div class="map-node intent">Intent detection</div>
-            <div class="map-node agent">AI agent</div>
-            <div class="map-node save">Lead saved</div>
-            <div class="map-node notify">Team notified</div>
-            <div class="map-line line-a"></div>
-            <div class="map-line line-b"></div>
-            <div class="map-line line-c"></div>
-            <div class="map-line line-d"></div>
-          </article>
-
-          <article class="device-stack reveal">
-            <div class="device-card device-one">
-              <small>WhatsApp</small>
-              <strong>New qualified inquiry</strong>
-              <span>Ready for follow-up</span>
-            </div>
-            <div class="device-card device-two">
-              <small>CRM</small>
-              <strong>Lead profile created</strong>
-              <span>Source, intent, budget, notes</span>
-            </div>
-            <div class="device-card device-three">
-              <small>Team</small>
-              <strong>Context delivered</strong>
-              <span>What happened and what to do next</span>
-            </div>
-          </article>
-
-          <article class="dashboard-mockup reveal">
-            <div class="mockup-topbar">
-              <span></span>
-              <span></span>
-              <span></span>
-              <strong>Automation Command Center</strong>
-            </div>
-            <div class="mockup-screen">
-              <div class="mockup-sidebar">
-                <span class="active">Inbox</span>
-                <span>Leads</span>
-                <span>CRM</span>
-                <span>Follow-up</span>
-              </div>
-              <div class="mockup-main">
-                <div class="mockup-stat">
-                  <small>New input</small>
-                  <strong>Customer asks for booking</strong>
-                </div>
-                <div class="mockup-flow">
-                  <span>Capture</span>
-                  <i></i>
-                  <span>Understand</span>
-                  <i></i>
-                  <span>Save</span>
-                  <i></i>
-                  <span>Notify</span>
-                </div>
-                <div class="mockup-panels">
-                  <div><small>AI decision</small><strong>Needs appointment slot</strong></div>
-                  <div><small>Output</small><strong>Reply sent + lead stored</strong></div>
-                  <div><small>Team</small><strong>Context delivered</strong></div>
-                </div>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="capabilities" class="section capability-section">
-        <div class="section-heading">
-          <p class="eyebrow">Automation capabilities</p>
-          <h2>Four practical systems that save time without making the page feel busy.</h2>
-          <p>Choose a capability to see what enters the workflow, what the automation handles, and what the business receives.</p>
-        </div>
-
-        <div class="capability-shell reveal">
-          <div class="capability-menu" role="tablist" aria-label="Automation capabilities">
-            <button class="is-active" type="button" data-capability="comments">
-              <span>01</span>
-              <strong>Social Media Comment Automation</strong>
-            </button>
-            <button type="button" data-capability="reminders">
-              <span>02</span>
-              <strong>Appointment Reminders</strong>
-            </button>
-            <button type="button" data-capability="reviews">
-              <span>03</span>
-              <strong>Review Collection</strong>
-            </button>
-            <button type="button" data-capability="missed">
-              <span>04</span>
-              <strong>Missed Call Follow-Up</strong>
-            </button>
-          </div>
-
-          <div class="capability-panel">
-            <p class="eyebrow" data-capability-label>Social pages</p>
-            <h3 data-capability-title>Replies to page comments and captures serious leads.</h3>
-            <p data-capability-description>For Facebook or Instagram pages where customers ask about price, availability, booking, delivery, or services in public comments.</p>
-
-            <div class="capability-flow">
-              <article>
-                <small>Input</small>
-                <strong data-capability-input>Customer comments on a post asking about price, booking, or availability.</strong>
-              </article>
-              <article>
-                <small>Automation</small>
-                <strong data-capability-automation>AI understands the comment, replies with approved wording, and flags serious leads for follow-up.</strong>
-              </article>
-              <article>
-                <small>Output</small>
-                <strong data-capability-output>The page stays responsive while the team receives cleaner lead context.</strong>
-              </article>
-            </div>
-
-            <div class="capability-tools" aria-label="Related tools">
-              <span>Facebook</span>
-              <span>Instagram</span>
-              <span>WhatsApp</span>
-              <span>CRM</span>
-              <span>Google Sheets</span>
-              <span>n8n</span>
-              <span>OpenAI</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section before-after">
-        <div class="section-heading compact">
-          <p class="eyebrow">Before / After</p>
-          <h2>The goal is not to add more tools. The goal is to remove friction.</h2>
-        </div>
-        <div class="compare-grid">
-          <article class="compare-card before reveal">
-            <h3>Before automation</h3>
-            <ul>
-              <li>Messages are handled manually</li>
-              <li>Leads get lost between chats and sheets</li>
-              <li>The team repeats the same answers</li>
-              <li>No clear handoff or follow-up logic</li>
-            </ul>
-          </article>
-          <article class="compare-card after reveal">
-            <h3>After automation</h3>
-            <ul>
-              <li>Customers get structured replies faster</li>
-              <li>Qualified leads are saved automatically</li>
-              <li>The team sees clean context</li>
-              <li>Follow-up becomes part of the system</li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section id="examples" class="section">
-        <div class="section-heading">
-          <p class="eyebrow">Selected system types</p>
-          <h2>System examples shown as real operating flows.</h2>
-          <p>Each example is described by what enters the workflow, what the automation does, and what the business receives.</p>
-        </div>
-        <div class="case-flow-grid">
-          <article class="case-flow reveal">
-            <h3>WhatsApp Ecommerce Assistant</h3>
-            <div><small>Input</small><p>Customer asks about product, price, stock, or ordering.</p></div>
-            <div><small>Automation</small><p>AI checks intent, collects missing details, and routes the request.</p></div>
-            <div><small>Output</small><p>Customer gets a clear reply while the lead/order context is saved.</p></div>
-          </article>
-          <article class="case-flow reveal">
-            <h3>Healthcare Booking Assistant</h3>
-            <div><small>Input</small><p>Patient asks about availability, specialty, doctor, or booking.</p></div>
-            <div><small>Automation</small><p>The system collects required details and prepares the appointment context.</p></div>
-            <div><small>Output</small><p>The team receives a clean booking request with the needed information.</p></div>
-          </article>
-          <article class="case-flow reveal">
-            <h3>Real Estate Lead Qualification</h3>
-            <div><small>Input</small><p>Buyer or renter sends budget, area, timing, and property interest.</p></div>
-            <div><small>Automation</small><p>Lead data is structured, scored, saved, and assigned to follow-up.</p></div>
-            <div><small>Output</small><p>The sales team gets a qualified lead instead of a raw chat message.</p></div>
-          </article>
-          <article class="case-flow reveal">
-            <h3>AI Customer Support Agent</h3>
-            <div><small>Input</small><p>Customer sends a repeated question or support request.</p></div>
-            <div><small>Automation</small><p>The agent answers safely, asks follow-up questions, and escalates when needed.</p></div>
-            <div><small>Output</small><p>Customers get faster support while the team keeps control of edge cases.</p></div>
-          </article>
-        </div>
-      </section>
-
-      <section id="contact" class="contact-section">
-        <div class="contact-inner reveal">
-          <p class="eyebrow">Work with Uniqx</p>
-          <h2>Have a repetitive process? Let us turn it into an automation system.</h2>
-          <p>Share the workflow, the tools you use, and the result you want. I will help you define the system before talking about price.</p>
-          <div class="contact-actions">
-            <a class="button primary" href="https://wa.me/message/2RP4AK5WXXLLE1" target="_blank" rel="noreferrer">WhatsApp</a>
-            <a class="button secondary" href="https://www.linkedin.com/in/abdalrhmandiaa/" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a class="button secondary" href="https://www.facebook.com/abdelrhmandiaaAI" target="_blank" rel="noreferrer">Facebook</a>
-          </div>
-          <small>Abdalrhman Diaa | AI Automation Developer | Cairo, Egypt</small>
-        </div>
-      </section>
-    </main>
-
-    <script>
-      const root = document.documentElement;
-      const toggle = document.querySelector('.theme-toggle');
-      const label = document.querySelector('.toggle-text');
-      const savedTheme = localStorage.getItem('uniqx-theme');
-      if (savedTheme) {
-        root.setAttribute('data-theme', savedTheme);
-        label.textContent = savedTheme === 'dark' ? 'Dark' : 'Light';
-      }
-      toggle.addEventListener('click', () => {
-        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        root.setAttribute('data-theme', next);
-        localStorage.setItem('uniqx-theme', next);
-        label.textContent = next === 'dark' ? 'Dark' : 'Light';
-      });
-
-      const workflowCard = document.getElementById('workflowCard');
-      workflowCard.addEventListener('pointermove', (event) => {
-        const rect = workflowCard.getBoundingClientRect();
-        const x = event.clientX - rect.left - rect.width / 2;
-        const y = event.clientY - rect.top - rect.height / 2;
-        workflowCard.style.setProperty('--tilt-x', `${(-y / rect.height * 16).toFixed(2)}deg`);
-        workflowCard.style.setProperty('--tilt-y', `${(x / rect.width * 16).toFixed(2)}deg`);
-      });
-      workflowCard.addEventListener('pointerleave', () => {
-        workflowCard.style.setProperty('--tilt-x', '0deg');
-        workflowCard.style.setProperty('--tilt-y', '0deg');
-      });
-
-      const reveals = document.querySelectorAll('.reveal');
-      const revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            revealObserver.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.14 });
-      reveals.forEach((item, index) => {
-        item.style.setProperty('--delay', `${Math.min(index % 8, 7) * 55}ms`);
-        revealObserver.observe(item);
-      });
-
-      const counters = document.querySelectorAll('[data-count]');
-      const countObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          const element = entry.target;
-          const target = Number(element.dataset.count);
-          let current = 0;
-          const tick = () => {
-            current = Math.min(target, current + Math.max(1, Math.ceil(target / 32)));
-            element.textContent = current === 25 ? `${current}+` : current;
-            if (current < target) requestAnimationFrame(tick);
-          };
-          tick();
-          countObserver.unobserve(element);
-        });
-      }, { threshold: 0.8 });
-      counters.forEach((counter) => countObserver.observe(counter));
-
-      const useCases = {
-        clinics: {
-          label: 'Clinics',
-          title: 'Booking and patient inquiry flow',
-          description: 'Patients ask about doctors, services, prices, or appointment slots. The system collects the missing details and prepares a clean booking request.',
-          problem: 'Reception gets repeated messages and incomplete booking details.',
-          system: 'AI asks for name, phone, service, preferred time, and saves the request.',
-          result: 'The team receives a complete patient request instead of a messy chat.'
-        },
-        ecommerce: {
-          label: 'Ecommerce',
-          title: 'Product questions, order intent, and follow-up',
-          description: 'Customers ask about products, prices, availability, delivery, and ordering steps. The system answers clearly and keeps order intent structured.',
-          problem: 'Support repeats the same answers and misses hot buying intent.',
-          system: 'AI answers common questions, collects order details, and saves the customer context.',
-          result: 'The team sees organized requests and can follow up with the right customer faster.'
-        },
-        realestate: {
-          label: 'Real estate',
-          title: 'Lead qualification before the first call',
-          description: 'Buyers and renters send budget, area, timing, and property preferences. The automation turns raw chat into a useful lead profile.',
-          problem: 'Sales teams receive raw messages without enough context to prioritize.',
-          system: 'The workflow collects budget, location, timeline, and property type, then routes the lead.',
-          result: 'The sales person receives clear context before calling.'
-        },
-        restaurants: {
-          label: 'Restaurants',
-          title: 'Reservations, menu questions, and customer support',
-          description: 'Customers ask about reservations, menus, opening hours, delivery, and special requests. The system handles the repeated parts and escalates edge cases.',
-          problem: 'Staff lose time answering repeated questions during busy hours.',
-          system: 'AI replies to common questions, collects reservation details, and alerts the team.',
-          result: 'Customers get faster answers while the team handles the important exceptions.'
-        },
-        custom: {
-          label: 'Custom operations',
-          title: 'A workflow for any repeated business process',
-          description: 'If the work has repeated inputs, rules, tools, and follow-up, it can usually become a controlled automation system.',
-          problem: 'Manual work is spread between chats, sheets, calls, and memory.',
-          system: 'We map the process, define rules, connect tools, and add human approval where needed.',
-          result: 'The business gets one clear system instead of scattered manual work.'
-        }
-      };
-
-      const usecaseButtons = document.querySelectorAll('[data-usecase]');
-      const usecaseFields = {
-        label: document.querySelector('[data-usecase-label]'),
-        title: document.querySelector('[data-usecase-title]'),
-        description: document.querySelector('[data-usecase-description]'),
-        problem: document.querySelector('[data-usecase-problem]'),
-        system: document.querySelector('[data-usecase-system]'),
-        result: document.querySelector('[data-usecase-result]')
-      };
-
-      usecaseButtons.forEach((button) => {
-        button.addEventListener('click', () => {
-          const current = useCases[button.dataset.usecase];
-          if (!current) return;
-          usecaseButtons.forEach((item) => item.classList.toggle('is-active', item === button));
-          usecaseFields.label.textContent = current.label;
-          usecaseFields.title.textContent = current.title;
-          usecaseFields.description.textContent = current.description;
-          usecaseFields.problem.textContent = current.problem;
-          usecaseFields.system.textContent = current.system;
-          usecaseFields.result.textContent = current.result;
-        });
-      });
-
-      const capabilities = {
-        comments: {
-          label: 'Social pages',
-          title: 'Replies to page comments and captures serious leads.',
-          description: 'For Facebook or Instagram pages where customers ask about price, availability, booking, delivery, or services in public comments.',
-          input: 'Customer comments on a post asking about price, booking, or availability.',
-          automation: 'AI understands the comment, replies with approved wording, and flags serious leads for follow-up.',
-          output: 'The page stays responsive while the team receives cleaner lead context.'
-        },
-        reminders: {
-          label: 'Appointments',
-          title: 'Sends reminders and keeps booking status clear.',
-          description: 'For clinics, restaurants, service providers, and sales teams that need fewer missed appointments and less manual confirmation.',
-          input: 'A customer has an upcoming appointment or booking.',
-          automation: 'The workflow sends a reminder, captures confirmation or cancellation, and updates the team.',
-          output: 'The business sees clearer attendance status before the appointment time.'
-        },
-        reviews: {
-          label: 'Reputation',
-          title: 'Collects reviews after service without chasing customers manually.',
-          description: 'For businesses that want more public reviews while handling unhappy feedback privately and professionally.',
-          input: 'A customer finishes a visit, order, appointment, or completed service.',
-          automation: 'The system asks for feedback, routes happy customers to review links, and escalates negative feedback.',
-          output: 'Good experiences turn into reviews, and problems reach the team before they grow.'
-        },
-        missed: {
-          label: 'Missed calls',
-          title: 'Turns missed calls into follow-up conversations.',
-          description: 'For teams that lose leads because calls arrive while they are busy, closed, or handling another customer.',
-          input: 'A customer calls and the business misses the call.',
-          automation: 'The system sends a follow-up message, asks how it can help, and saves the inquiry as a lead.',
-          output: 'Missed calls become trackable conversations instead of lost opportunities.'
-        }
-      };
-
-      const capabilityButtons = document.querySelectorAll('[data-capability]');
-      const capabilityFields = {
-        label: document.querySelector('[data-capability-label]'),
-        title: document.querySelector('[data-capability-title]'),
-        description: document.querySelector('[data-capability-description]'),
-        input: document.querySelector('[data-capability-input]'),
-        automation: document.querySelector('[data-capability-automation]'),
-        output: document.querySelector('[data-capability-output]')
-      };
-
-      capabilityButtons.forEach((button) => {
-        button.addEventListener('click', () => {
-          const current = capabilities[button.dataset.capability];
-          if (!current) return;
-          capabilityButtons.forEach((item) => item.classList.toggle('is-active', item === button));
-          capabilityFields.label.textContent = current.label;
-          capabilityFields.title.textContent = current.title;
-          capabilityFields.description.textContent = current.description;
-          capabilityFields.input.textContent = current.input;
-          capabilityFields.automation.textContent = current.automation;
-          capabilityFields.output.textContent = current.output;
-        });
-      });
-
-    </script>
-  </body>
+<footer class="wrap">
+  <svg class="logo logo-lg" viewBox="0 0 1262 300" role="img" aria-label="Diaa uniqx"><rect width="300" height="300" rx="72" fill="#8c3a4b"/><path fill="#f3eeef" d="M85 230V70H149.1Q167.3 70 182.6 75.8Q197.9 81.6 209.3 92.3Q220.8 103.1 227 117.7Q233.2 132.3 233.2 150Q233.2 167.5 227 182.2Q220.8 196.9 209.4 207.6Q198.1 218.2 182.8 224.1Q167.5 230 149.6 230ZM120.6 101V198.7H148.7Q163.2 198.7 174.1 192.9Q184.9 187.2 190.8 176.1Q196.7 165 196.7 149.8Q196.7 134.6 190.7 123.7Q184.7 112.8 174 106.9Q163.2 101 148.7 101Z" transform="translate(85 0) scale(.95 1) translate(-85 0)"/><rect x="210" y="195" width="35" height="35" rx="7" fill="#a8a1a4"/><path fill="var(--text)" d="M375 220V86.1H428.7Q443.8 86.1 456.6 91Q469.4 95.8 479 104.8Q488.6 113.8 493.8 126Q499 138.3 499 153.1Q499 167.7 493.8 180Q488.6 192.3 479.1 201.2Q469.6 210.1 456.8 215.1Q444 220 429 220ZM404.8 112.1V193.8H428.3Q440.4 193.8 449.5 189Q458.6 184.2 463.6 174.9Q468.5 165.6 468.5 152.9Q468.5 140.2 463.5 131.1Q458.4 122 449.4 117Q440.4 112.1 428.3 112.1ZM515.3 220V127.8H544.3V220ZM529.9 115.1Q523.1 115.1 518.6 110.5Q514.2 105.8 514.2 99.2Q514.2 92.4 518.6 87.8Q523.1 83.3 529.9 83.3Q536.8 83.3 541.1 87.8Q545.5 92.4 545.5 99.2Q545.5 105.8 541.1 110.5Q536.8 115.1 529.9 115.1ZM603.3 221.9Q590.6 221.9 580.7 215.6Q570.7 209.4 564.9 198.6Q559.1 187.8 559.1 173.9Q559.1 160.1 564.9 149.3Q570.7 138.5 580.7 132.2Q590.6 125.9 603.3 125.9Q612.6 125.9 620.2 129.5Q624.9 131.8 628.7 135.4V127.8H657.2V220H628.7V212.6Q625.1 216 620.2 218.3Q612.6 221.9 603.3 221.9ZM609.2 195.7Q618.5 195.7 624.2 189.6Q629.9 183.4 629.9 173.9Q629.9 167.5 627.3 162.5Q624.7 157.6 620.1 154.9Q615.5 152.1 609.4 152.1Q603.3 152.1 598.7 154.9Q594 157.6 591.3 162.5Q588.5 167.5 588.5 173.9Q588.5 180.2 591.2 185.1Q593.8 190 598.6 192.9Q603.3 195.7 609.2 195.7ZM716.1 221.9Q703.4 221.9 693.5 215.6Q683.5 209.4 677.7 198.6Q672 187.8 672 173.9Q672 160.1 677.7 149.3Q683.5 138.5 693.5 132.2Q703.4 125.9 716.1 125.9Q725.4 125.9 733 129.5Q737.8 131.8 741.6 135.4V127.8H770V220H741.6V212.6Q738 216 733 218.3Q725.4 221.9 716.1 221.9ZM722 195.7Q731.3 195.7 737 189.6Q742.7 183.4 742.7 173.9Q742.7 167.5 740.1 162.5Q737.6 157.6 732.9 154.9Q728.3 152.1 722.2 152.1Q716.1 152.1 711.5 154.9Q706.9 157.6 704.1 162.5Q701.4 167.5 701.4 173.9Q701.4 180.2 704 185.1Q706.7 190 711.4 192.9Q716.1 195.7 722 195.7Z"/><path fill="var(--muted)" d="M863.3 221.9Q852.3 221.9 843.5 216.9Q834.8 211.9 829.9 203.1Q825 194.3 825 182.6V130.7H841.9V181.8Q841.9 189.2 844.5 194.5Q847 199.9 851.9 202.7Q856.8 205.5 863.3 205.5Q873.3 205.5 878.9 199.2Q884.6 192.9 884.6 181.8V130.7H901.5V182.6Q901.5 194.3 896.6 203.1Q891.7 211.9 883.2 216.9Q874.6 221.9 863.3 221.9ZM987.4 220V167.9Q987.4 157.8 981 151.2Q974.6 144.6 964.4 144.6Q957.7 144.6 952.4 147.6Q947.2 150.7 944.2 155.9Q941.1 161.2 941.1 167.9V220H924.2V130.7H941.1V142.2Q945.3 136.9 951.3 133.4Q959.4 128.9 969.5 128.9Q979.7 128.9 987.5 133.9Q995.3 139 999.8 147.2Q1004.3 155.4 1004.3 164.6V220ZM1027.4 220V130.7H1044.3V220ZM1035.9 112.9Q1031.2 112.9 1028.2 109.8Q1025.1 106.7 1025.1 102Q1025.1 97.5 1028.2 94.4Q1031.2 91.3 1035.9 91.3Q1040.6 91.3 1043.6 94.4Q1046.6 97.5 1046.6 102Q1046.6 106.7 1043.6 109.8Q1040.6 112.9 1035.9 112.9ZM1107.5 221.9Q1095.1 221.9 1085.1 215.8Q1075.1 209.7 1069.4 199.1Q1063.7 188.6 1063.7 175.5Q1063.7 162.3 1069.4 151.8Q1075.1 141.3 1085.1 135.1Q1095.1 128.9 1107.3 128.9Q1117.6 128.9 1125.7 133Q1132.6 136.7 1137.2 142.9V130.7H1154.1V257.4H1137.2V207.8Q1132.6 214 1125.7 217.6Q1117.6 221.9 1107.5 221.9ZM1110.1 205.9Q1122.7 205.9 1130.4 197.4Q1138.1 188.8 1138.1 175.5Q1138.1 166.3 1134.6 159.4Q1131.1 152.5 1124.8 148.7Q1118.6 144.8 1110.1 144.8Q1101.6 144.8 1095.2 148.8Q1088.7 152.7 1084.9 159.6Q1081.2 166.4 1081.2 175.3Q1081.2 184.3 1084.9 191.2Q1088.7 198 1095.2 202Q1101.6 205.9 1110.1 205.9Z"/><path fill="var(--accent-text)" d="M1227.4 220 1211.9 195 1195.8 220H1167L1197 177.2L1168.6 136.1H1199.5L1213.4 158.9L1227.6 136.1H1256.3L1228.3 176.7L1258 220Z"/></svg>
+  <p class="caption-2 muted">Abdalrhman Diaa, AI Automation Developer, Cairo, Egypt</p>
+  <p class="caption-4 legal"><a href="./privacy.html">Privacy policy</a><a href="./terms.html">Terms</a></p>
+</footer>
+<script src="./script.js"></script>
+</body>
 </html>
